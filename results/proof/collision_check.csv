@@ -1,0 +1,5 @@
+Run,Simulated time (min),Collision check,Collisions,Good parts on pallet
+"Before, production hour",65.0,on,0,104
+"After, production hour",65.0,on,0,132
+"After, one cycle in the CoppeliaSim window",1.9,on,0,1
+Deliberate collision test (box in the path of Robot 1),0.4,on,1,0

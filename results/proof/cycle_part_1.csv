@@ -1,0 +1,11 @@
+Time (s),Station,Step
+15.42,1 Feeding,Robot 1 picks the blank
+21.38,2 Machining,CNC 1 starts
+30.38,2 Machining,CNC 1 finished
+44.39,2 Machining,CNC 2 starts
+52.39,2 Machining,CNC 2 finished
+74.67,3 Inspection,Part accepted
+79.87,3 Inspection,Robot 2 puts part on good belt
+90.00,4 Assembly,Robot 3 places the cover
+101.24,5 Laser welding,Cover welded
+113.16,6 Palletizing,Robot 4 puts part on the pallet
