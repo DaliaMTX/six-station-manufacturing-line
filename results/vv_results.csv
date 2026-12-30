@@ -1,0 +1,6 @@
+Case,Requirement measured,VDI 2206 level,Pass limit,Measured,Result,Evidence
+VER-1,Distance between stopped part and pick point,Component / module (Station 1 feeder),max 2 mm over at least 20 parts,0.37 mm worst of 32 stops,PASS,notes_validation_stops.txt
+VER-2,"Emergency stop: time until all four robots stand still, movement until reset, laser",Module / system integration (safety function),max 0.5 s; 0 mm; laser off at once,0.24 s; 0 mm; laser off after 0.01 s,PASS,"notes_laser_stop.txt, notes_safety_test.txt"
+VER-3,Distance between centre of cover and centre of part,Component / module (Station 4 assembly),max 2 mm over at least 20 parts,0.80 mm worst of 133 parts,PASS,log_after_full_hour.csv
+VAL-1,Good parts on pallets in one hour with refills and pallet changes,System (whole line in use),at least 120 per hour,124 per hour (line before the change: 97),PASS,log_after_full_hour.csv
+VAL-2,Two emergency stops + one light-curtain stop + empty feeder: every part traced,System (whole line in use),0 lost / 0 misrouted / 0 collisions,"0 / 0 / 0; all 27 parts at final place (22 pallet, 5 reject belt)",PASS,log_validation_stops_complete.csv

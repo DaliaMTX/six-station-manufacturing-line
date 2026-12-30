@@ -1,0 +1,17 @@
+150.00 estop triggered
+150.61 estop: everything at rest 0.24 s after trigger
+152.51 reset pressed while still triggered -> line stopped=1
+153.01 cause removed, no reset yet -> line stopped=1, movement during stop=0.000000
+153.31 after reset -> line stopped=0
+256.51 curtain triggered
+257.12 curtain: everything at rest 0.25 s after trigger
+259.02 reset pressed while still triggered -> line stopped=1
+259.52 cause removed, no reset yet -> line stopped=1, movement during stop=0.000000
+259.82 after reset -> line stopped=0
+328.01 estop triggered
+328.62 estop: everything at rest 0.24 s after trigger
+330.52 reset pressed while still triggered -> line stopped=1
+331.02 cause removed, no reset yet -> line stopped=1, movement during stop=0.000000
+331.32 after reset -> line stopped=0
+362.42 magazine refilled 20 s after running empty
+700.01 END stopped=0 collisions=0 pass=21 fail=3 palletized=19 feeder_stops=32 worst=0.374mm wall=1248

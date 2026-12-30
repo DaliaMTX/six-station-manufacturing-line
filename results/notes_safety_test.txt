@@ -1,0 +1,21 @@
+17.21 estop triggered
+17.81 estop: everything at rest 0.24 s after trigger
+19.71 reset pressed while still triggered -> line stopped=1
+20.21 cause removed, no reset yet -> line stopped=1, movement during stop=0.000000
+20.51 after reset -> line stopped=0
+26.00 curtain triggered
+26.60 curtain: everything at rest 0.24 s after trigger
+28.50 reset pressed while still triggered -> line stopped=1
+29.00 cause removed, no reset yet -> line stopped=1, movement during stop=0.000000
+29.30 after reset -> line stopped=0
+35.10 estop triggered
+35.71 estop: everything at rest 0.00 s after trigger
+37.61 reset pressed while still triggered -> line stopped=1
+38.11 cause removed, no reset yet -> line stopped=1, movement during stop=0.000000
+38.41 after reset -> line stopped=0
+44.01 curtain triggered
+44.62 curtain: everything at rest 0.25 s after trigger
+46.52 reset pressed while still triggered -> line stopped=1
+47.02 cause removed, no reset yet -> line stopped=1, movement during stop=0.000000
+47.32 after reset -> line stopped=0
+52.01 END stopped=0 collisions=0 pass=0 fail=0 palletized=0 feeder_stops=6 worst=0.374mm wall=118

@@ -1,0 +1,42 @@
+Measure,Before,After,Change (%)
+Station 1 feeder: fastest time per part (s),5.5,5.5,0.0
+Average output interval (s),32.35,25.82,-20.2
+Parts inspected in the hour,111,140,26.1
+Parts accepted at inspection per hour,97.0,126.0,29.9
+Finished good parts on pallets per hour,97.0,124.0,27.8
+Share accepted (%),87.39,90.0,3.0
+Full pallets in the run,4,5,25.0
+Simulated time with collision check (min),65.02,65.02,0.0
+Collisions in that time,0,0,
+Station 2 Robot 1: work time per inspected part (s),32.35,25.82,-20.2
+Station 2 Robot 1: busy (%),100.0,100.0,0.0
+Station 2 Robot 1: starved (%),0.0,0.0,
+Station 2 Robot 1: blocked (%),0.0,0.0,
+Station 2 CNC 1: work time per inspected part (s),8.98,8.97,-0.1
+Station 2 CNC 1: busy (%),27.75,34.75,25.2
+Station 2 CNC 1: starved (%),53.32,0.0,-100.0
+Station 2 CNC 1: blocked (%),18.93,65.25,244.7
+Station 2 CNC 2: work time per inspected part (s),8.05,8.03,-0.2
+Station 2 CNC 2: busy (%),24.89,31.11,25.0
+Station 2 CNC 2: starved (%),46.53,0.0,-100.0
+Station 2 CNC 2: blocked (%),28.58,68.89,141.0
+Station 3 inspection: work time per inspected part (s),2.99,3.01,0.7
+Station 3 inspection: busy (%),9.25,11.67,26.1
+Station 3 inspection: starved (%),81.56,76.74,-5.9
+Station 3 inspection: blocked (%),9.19,11.59,26.1
+Station 3 Robot 2: work time per inspected part (s),6.61,6.61,-0.1
+Station 3 Robot 2: busy (%),20.43,25.58,25.2
+Station 3 Robot 2: starved (%),79.57,74.42,-6.5
+Station 3 Robot 2: blocked (%),0.0,0.0,
+Station 4 assembly (Robot 3): work time per inspected part (s),5.96,6.1,2.2
+Station 4 assembly (Robot 3): busy (%),18.43,23.61,28.1
+Station 4 assembly (Robot 3): starved (%),81.57,76.39,-6.3
+Station 4 assembly (Robot 3): blocked (%),0.0,0.0,
+Station 5 laser welding: work time per inspected part (s),5.06,5.2,2.9
+Station 5 laser welding: busy (%),15.63,20.14,28.9
+Station 5 laser welding: starved (%),82.57,77.53,-6.1
+Station 5 laser welding: blocked (%),1.81,2.33,28.9
+Station 6 palletizing (Robot 4): work time per inspected part (s),9.96,10.21,2.5
+Station 6 palletizing (Robot 4): busy (%),30.79,39.53,28.4
+Station 6 palletizing (Robot 4): starved (%),69.21,60.47,-12.6
+Station 6 palletizing (Robot 4): blocked (%),0.0,0.0,
